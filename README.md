@@ -3,7 +3,7 @@
 **Emlak, vasıta ve ikinci el ilanlarının verilip arandığı bir web uygulaması.**
 React, TypeScript ve Tailwind CSS ile geliştirildi. Veriler tarayıcının LocalStorage'ında saklanır.
 
-🔗 **Canlı demo:** https://cwtch-pazarilani.netlify.app
+🔗 **Canlı demo:** https://yeniilanlar.netlify.app
 
 ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
