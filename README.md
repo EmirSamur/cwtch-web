@@ -10,6 +10,22 @@ React, TypeScript ve Tailwind CSS ile geliştirildi. Veriler tarayıcının Loca
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 
+![CWTCH ana sayfa](docs/screenshots/01-ana-sayfa.jpg)
+
+---
+
+## Ekran görüntüleri
+
+| İlanlar (Listele) | İlan detayı |
+|---|---|
+| ![İlanlar sayfası](docs/screenshots/03-ilanlar.jpg) | ![İlan detayı](docs/screenshots/04-ilan-detayi.jpg) |
+| **İlan ver (Ekle)** | **İlanlarım (Güncelle / Sil)** |
+| ![İlan ver formu](docs/screenshots/05-ilan-ver.jpg) | ![İlanlarım sayfası](docs/screenshots/06-ilanlarim.jpg) |
+
+![Vitrin](docs/screenshots/02-vitrin.jpg)
+
+İlanlar sayfasındaki ortadaki kartta, kartın üzerine gelindiğinde iki kolun içeri kapanıp ilanı "sardığı" an görülüyor.
+
 ---
 
 ## Proje hakkında
