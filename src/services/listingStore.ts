@@ -9,8 +9,8 @@ import { SEED_LISTINGS } from '../data/seed'
  * - Bileşenler subscribe() ile değişikliklerden haberdar olur (useSyncExternalStore).
  */
 
-const LISTINGS_KEY = 'cwtch.listings.v1'
-const FAVORITES_KEY = 'cwtch.favorites.v1'
+const LISTINGS_KEY = 'cwtch.listings.v2'
+const FAVORITES_KEY = 'cwtch.favorites.v2'
 const SELLER_KEY = 'cwtch.seller.v1'
 
 export class StorageFullError extends Error {
